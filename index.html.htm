@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Temas Supertemas ENEM 2025 - Degustação Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #6366f1; --secondary: #ec4899; --accent: #14b8a6; --dark: #1e293b; --light: #f8fafc;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --shadow: 0 10px 30px rgba(0,0,0,0.1); --shadow-hover: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--dark); background: linear-gradient(180deg, #f8fafc 0%, #e0e7ff 100%); overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 700; }
+        .icon { width: 1.5rem; height: 1.5rem; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: inline-block; vertical-align: middle; }
+        
+        .cover { min-height: 100vh; background: var(--gradient-1); display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 2rem; position: relative; overflow: hidden; }
+        .cover::before { content: ''; position: absolute; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 50px 50px; animation: float 20s linear infinite; }
+        @keyframes float { 0% { transform: translate(0, 0); } 100% { transform: translate(50px, 50px); } }
+        .cover-content { position: relative; z-index: 1; max-width: 800px; }
+        .cover h1 { font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 800; margin-bottom: 1rem; text-shadow: 0 4px 20px rgba(0,0,0,0.2); animation: slideDown 1s ease-out; display: flex; align-items: center; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .cover h1 .icon { width: clamp(2.5rem, 8vw, 4rem); height: clamp(2.5rem, 8vw, 4rem); }
+        .cover .subtitle { font-size: clamp(1rem, 2.5vw, 1.5rem); font-weight: 300; opacity: 0.95; margin-bottom: 2rem; animation: slideUp 1s ease-out 0.3s both; }
+        .cover .author { font-size: 1.1rem; font-weight: 500; opacity: 0.9; animation: fadeIn 1s ease-out 0.6s both; margin-top: 2rem; }
+        .cover-content > div { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-50px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(50px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        .subsection > p, .card-content, .strategy-card .card-content, .thesis-box, .argument p, .intervention-item p { text-align: justify; }
+        
+        .badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.2); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; backdrop-filter: blur(10px); }
+        .badge .icon { width: 20px; height: 20px; }
+        
+        .cover .scroll-down { display: inline-block; margin-top: 2rem; padding: 0.75rem 2rem; border: 2px solid rgba(255, 255, 255, 0.8); border-radius: 50px; color: white; text-decoration: none; font-weight: 600; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(5px); transition: all 0.3s ease; animation: fadeIn 1s ease-out 0.9s both; }
+        .cover .scroll-down:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-3px); }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 3rem 1.5rem; }
+        
+        .theme-section { background: white; border-radius: 20px; padding: 3rem; margin: 3rem 0; box-shadow: var(--shadow); scroll-margin-top: 2rem; }
+        .theme-header { display: flex; align-items: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 3px solid #e0e7ff; gap: 1rem; }
+        .theme-number { font-size: 3rem; font-weight: 800; background: var(--gradient-1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .theme-title { font-size: 2rem; color: var(--dark); flex: 1; }
+        
+        .context-badge { display: inline-flex; align-items: center; background: var(--gradient-2); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-right: 0.5rem; margin-top: 1.25rem; }
+        .context-badge .icon { display: none; }
+        
+        .subsection { margin: 2.5rem 0; }
+        .subsection-title { font-size: 1.5rem; color: var(--primary); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem; }
+        .subsection-title .icon { width: 28px; height: 28px; }
+        
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+        .card { background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%); padding: 1.5rem; border-radius: 15px; border-left: 4px solid var(--primary); transition: all 0.3s ease; }
+        .card:hover { transform: translateX(5px); box-shadow: var(--shadow); }
+        .card-title { font-weight: 600; color: var(--primary); margin-bottom: 0.5rem; font-size: 1.1rem; display: flex; align-items: center; gap: 0.5rem; }
+        .card-title .icon { width: 20px; height: 20px; }
+        .card-content { color: #475569; font-size: 0.95rem; }
+        
+        .strategy-card { background: linear-gradient(135deg, #fdf4ff 0%, #f3e8ff 100%); border: 2px solid #e9d5ff; border-left: 5px solid var(--secondary); padding: 1.5rem; border-radius: 15px; margin-top: 2rem; }
+        .strategy-card .card-title { color: var(--secondary); font-size: 1.2rem; margin-bottom: 1rem; }
+        .strategy-card .card-content { color: #5b21b6; font-size: 1rem; line-height: 1.7; }
+        .strategy-card .card-content strong { color: #a21caf; }
+        
+        .thesis-box { background: #4facfe; color: white; padding: 2rem; border-radius: 15px; margin: 1.5rem 0; font-size: 1.1rem; line-height: 1.8; box-shadow: var(--shadow); }
+        
+        .argument { background: white; border: 2px solid #e0e7ff; border-radius: 15px; padding: 2rem; margin: 1.5rem 0; transition: all 0.3s ease; }
+        .argument p { line-height: 1.7; color: #334155; }
+        .argument:hover { border-color: var(--primary); box-shadow: var(--shadow); }
+        .argument-header { font-size: 1.3rem; font-weight: 700; color: var(--primary); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+        .argument-category { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--gradient-4); color: white; padding: 0.3rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+        
+        .intervention-box { background: var(--gradient-1); color: white; padding: 2rem; border-radius: 15px; margin: 1.5rem 0; box-shadow: var(--shadow); }
+        .intervention-item { background: rgba(255,255,255,0.2); backdrop-filter: blur(10px); padding: 1rem; border-radius: 10px; margin: 1rem 0; }
+        .intervention-label { font-weight: 700; font-size: 1.1rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        
+        .cta-box { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 3px solid #f59e0b; border-radius: 20px; padding: 3rem; margin: 3rem 0; text-align: center; box-shadow: 0 15px 40px rgba(245, 158, 11, 0.3); }
+        .cta-box h2 { color: #92400e; font-size: 2rem; margin-bottom: 1.5rem; }
+        .cta-box p { color: #78350f; font-size: 1.2rem; margin-bottom: 2rem; line-height: 1.8; }
+        .cta-button { display: inline-block; background: var(--gradient-1); color: white; padding: 1.5rem 3rem; border-radius: 50px; font-size: 1.3rem; font-weight: 700; text-decoration: none; box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4); transition: all 0.3s ease; animation: pulse 2s ease-in-out infinite; }
+        .cta-button:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6); }
+        
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        
+        .progress-bar { position: fixed; top: 0; left: 0; height: 4px; background: var(--gradient-1); z-index: 9999; transition: width 0.1s ease; }
+        .back-to-top { position: fixed; bottom: 2rem; right: 2rem; background: var(--gradient-1); color: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: var(--shadow); opacity: 0; transition: all 0.3s ease; z-index: 1000; }
+        .back-to-top.visible { opacity: 1; }
+        .back-to-top:hover { transform: translateY(-5px); }
+        
+        @media (max-width: 768px) { 
+            .cover h1 { font-size: 2.5rem; } 
+            .cover .subtitle { font-size: 1.2rem; } 
+            .container { padding: 2rem 1rem; } 
+            .theme-section { padding: 2rem 1.5rem; } 
+            .theme-title { font-size: 1.5rem; } 
+            .card-grid { grid-template-columns: 1fr; } 
+            .strategy-card { padding: 1.5rem; } 
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <svg class="icon" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </div>
+
+    <section class="cover">
+        <div class="cover-content">
+            <h1 style="font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: 0.5rem;">
+                <svg class="icon" viewBox="0 0 24 24" style="width: clamp(2.5rem, 8vw, 4rem); height: clamp(2.5rem, 8vw, 4rem);"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                10 Supertemas
+            </h1>
+            <div style="font-size: clamp(1.9rem, 5vw, 2.8rem); font-weight: 800; margin: 0.5rem 0 1.5rem 0; text-shadow: 0 4px 20px rgba(0,0,0,0.2);">
+                ENEM 2025
+            </div>
+            <p class="subtitle" style="margin-bottom: 2rem; font-size: clamp(1rem, 2.5vw, 1.5rem);">Guia completo e atualizado de preparação para redação</p>
+            
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin: 0 auto; max-width: 1100px; padding: 0 1rem;">
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+                    <span class="badge" style="white-space: nowrap;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        Uso estratégico do repertório
+                    </span>
+                    <span class="badge" style="white-space: nowrap;">
+                        <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        Sugestões de tese
+                    </span>
+                    <span class="badge" style="white-space: nowrap;">
+                        <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        Argumentos estruturados
+                    </span>
+                </div>
+                
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
+                    <span class="badge" style="white-space: nowrap;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+                        Propostas de intervenção
+                    </span>
+                    <span class="badge" style="white-space: nowrap;">
+                        <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Dicas de ouro
+                    </span>
+                </div>
+
+                <span class="badge" style="white-space: nowrap; background: #f093fb; animation: pulse 2s ease-in-out infinite;">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                    Novidades ENEM 2025
+                </span>
+            </div>
+            
+
+            
+            <a href="#boas-vindas" class="scroll-down" onclick="event.preventDefault(); document.getElementById('boas-vindas').scrollIntoView({ behavior: 'smooth' });">
+                Começar a preparação ↓
+            </a>
+            
+            <div style="margin-top: 2rem; padding: 1.5rem; background: rgba(255,255,255,0.15); border-radius: 15px; backdrop-filter: blur(10px);">
+                <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">📖 VERSÃO DE DEGUSTAÇÃO PREMIUM</p>
+                <p style="font-size: 0.95rem; opacity: 0.9;">Esta é uma prévia do material completo. Você terá acesso a 1 tema completo dos 10 disponíveis!</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="theme-section" id="boas-vindas">
+            <div class="theme-header">
+                <span class="theme-number">
+                    <svg class="icon" viewBox="0 0 24 24" style="stroke-width: 2.5; -webkit-text-fill-color: var(--primary);">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                </span>
+                <h2 class="theme-title">Boas-vindas e como usar este guia</h2>
+            </div>
+
+            <div class="subsection" style="margin-top: 0;">
+                <p style="text-align: justify; font-size: 1.1rem; margin-bottom: 1.5rem;"><strong>Olá, estudante!</strong></p>
+                <p style="text-align: justify; margin-bottom: 1.5rem;">Se você tem este guia em mãos, é porque sabe que a Redação do ENEM pode ser o diferencial decisivo para sua aprovação. Afinal, é a única prova em que você tem controle total para construir uma nota 900+.</p>
+                <p style="text-align: justify; margin-bottom: 2rem;">Mas atenção: este não é apenas mais um material com temas prováveis. Este é um <strong>guia estratégico</strong>! Nosso objetivo não é que você <i>decore</i> os 10 temas, e sim que você domine a estrutura argumentativa que funciona para qualquer tema que cair na prova.</p>
+                <p style="text-align: justify; font-size: 1.1rem; font-weight: 600; color: var(--primary); margin-bottom: 1.5rem;">Para aproveitar ao máximo o material, siga estas instruções de estudo:</p>
+                
+                <div class="argument" style="border-color: var(--primary); background: #f8fafc; padding: 1.5rem;">
+                    <p><strong>1. Não leia apenas, estude ativamente.</strong> Use os "Argumentos Estruturados" como base, mas tente reescrevê-los com suas próprias palavras.</p>
+                </div>
+                <div class="argument" style="border-color: var(--secondary); background: #fdf4ff; padding: 1.5rem;">
+                    <p><strong>2. Foque na Estratégia.</strong> A seção <strong>"Uso estratégico do repertório"</strong> (a caixa rosa) é a parte mais valiosa deste guia. Ela ensina <i>como</i> usar um repertório para <i>provar</i> sua tese, que é exatamente o que exige a Competência II da redação do ENEM.</p>
+                </div>
+                <div class="argument" style="border-color: var(--accent); background: #f0fdfa; padding: 1.5rem;">
+                    <p><strong>3. Entenda a "Proposta espelhada".</strong> Note como cada "Proposta de intervenção" (a caixa verde) foi desenhada para resolver os dois problemas que apresentei nos argumentos (D1 e D2). Isso é um projeto de texto nota 900+.</p>
+                </div>
+                <div class="argument" style="border-color: #f59e0b; background: #fffbeb; padding: 1.5rem;">
+                    <p><strong>4. Domine repertórios que funcionam para vários temas.</strong> No final deste guia, você encontrará a seção "Repertórios versáteis" — sua caixa de ferramentas com referências que podem ser adaptadas para diversos temas da prova.</p>
+                </div>
+
+                <p style="text-align: justify; font-size: 1.1rem; font-weight: 500; margin-top: 2rem;">
+                    A sua aprovação começa com uma redação de excelência. Estamos aqui para guiá-lo.
+                </p>
+                <p style="text-align: right; font-size: 1.1rem; font-weight: 700; margin-top: 1.5rem; color: var(--dark);">
+                    Prof. Jozimar
+                </p>
+            </div>
+        </section>
+<section class="theme-section" id="novidades-preview" style="background: linear-gradient(135deg, #fff1f8 0%, #fce7f3 100%); border: 3px solid var(--secondary); box-shadow: 0 15px 50px rgba(236, 72, 153, 0.2);">
+            <div class="theme-header" style="border-bottom-color: var(--secondary);">
+                <span class="theme-number" style="background: var(--gradient-2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                    <svg class="icon" viewBox="0 0 24 24" style="width: 3.5rem; height: 3.5rem; stroke: var(--secondary); -webkit-text-fill-color: var(--secondary);">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                </span>
+                <h2 class="theme-title" style="color: #be185d;">NOVIDADES ENEM 2025: O QUE MUDOU?</h2>
+            </div>
+
+            <div class="subsection" style="margin-top: 2rem;">
+                <div style="background: linear-gradient(135deg, #fff1f8 0%, #fce7f3 100%); border-left: 6px solid #ec4899; padding: 2rem; border-radius: 15px; margin-bottom: 2rem; box-shadow: 0 8px 25px rgba(236, 72, 153, 0.15);">
+                    <h3 style="color: #be185d; font-size: 1.6rem; font-weight: 800; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem;">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 32px; height: 32px; stroke: #be185d;">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="12"></line>
+                            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                        </svg>
+                        ⚠️ ATENÇÃO ao "Repertório de bolso"!
+                    </h3>
+                    
+                    <p style="text-align: justify; margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.8; color: #831843;">
+                        A <strong>maior novidade da Cartilha 2025</strong> é o alerta explícito sobre o <strong>"repertório de bolso"</strong> — aquelas referências decoradas que você usa em qualquer tema, de forma genérica e forçada.
+                    </p>
+
+                    <div style="background: white; padding: 1.5rem; border-radius: 12px; margin: 1.5rem 0; border: 2px solid #fbcfe8;">
+                        <h4 style="color: #be185d; font-weight: 700; margin-bottom: 1rem; font-size: 1.2rem;">📌 O que mudou:</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.75rem 0; color: #831843; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px; stroke: #be185d; flex-shrink: 0; margin-top: 2px;">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>A banca agora <strong>penaliza repertórios prontos</strong> (como "Utopia" de Thomas More, "Bauman" genérico etc.).</span>
+                            </li>
+                            <li style="padding: 0.75rem 0; color: #831843; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px; stroke: #be185d; flex-shrink: 0; margin-top: 2px;">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>Repertórios devem ser <strong>legitimamente relacionados ao tema</strong> e <strong>bem contextualizados.</strong></span>
+                            </li>
+                            <li style="padding: 0.75rem 0; color: #831843; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <svg class="icon" viewBox="0 0 24 24" style="width: 20px; height: 20px; stroke: #be185d; flex-shrink: 0; margin-top: 2px;">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span><strong>Não basta citar</strong>: É preciso <strong>explicar</strong> e <strong>articular</strong> com seu argumento.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div style="background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%); padding: 1.5rem; border-radius: 12px; border-left: 4px solid #059669; margin-top: 1.5rem;">
+                        <h4 style="color: #065f46; font-weight: 700; margin-bottom: 1rem; font-size: 1.2rem;">✅ Como evitar o repertório de bolso:</h4>
+                        <ol style="padding-left: 1.5rem; color: #065f46;">
+                            <li style="padding: 0.5rem 0;"><strong>Escolha repertórios específicos</strong> que realmente dialoguem com o tema.</li>
+                            <li style="padding: 0.5rem 0;"><strong>Explique o conceito</strong> antes de aplicá-lo.</li>
+                            <li style="padding: 0.5rem 0;"><strong>Mostre domínio</strong> do conteúdo (não apenas o nome do autor).</li>
+                            <li style="padding: 0.5rem 0;"><strong>Articule organicamente</strong> com sua tese.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); border: 3px solid #f59e0b; border-radius: 15px; padding: 2rem; margin-top: 2rem; text-align: center; box-shadow: 0 8px 25px rgba(245, 158, 11, 0.2);">
+                    <h3 style="color: #92400e; font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem;">
+                        <svg class="icon" viewBox="0 0 24 24" style="width: 28px; height: 28px; stroke: #92400e; margin-bottom: -5px;">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        Isso é apenas o começo!
+                    </h3>
+                    <p style="color: #78350f; font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
+                        Na <strong>versão completa</strong>, você encontrará:<br><br>
+                        ✨ <strong>Exemplos práticos de repertório PRODUTIVO</strong> (Maria Beatriz Nascimento, Maria Firmina dos Reis, Cartola).<br>
+                        ✨ <strong>Outras mudanças importantes da Cartilha 2025</strong> (Competência V mais rigorosa, ênfase em autoria).<br>
+                        ✨ <strong>Exemplos de Redações Nota 1000 comentadas.</strong><br>
+                        ✨ <strong>Link direto para baixar a Cartilha Completa do ENEM 2025.</strong><br>
+                        ✨ <strong>Resumo: O que fazer e o que evitar em 2025.</strong>
+                    </p>
+                    <div style="background: white; padding: 1.5rem; border-radius: 12px; border: 2px solid #f59e0b; margin-top: 1.5rem;">
+                        <p style="color: #92400e; font-weight: 700; font-size: 1.2rem; margin: 0;">
+                            💡 Esta seção completa está esperando por você no guia definitivo!
+                        </p>
+                    </div>
+                <a href="https://pay.hotmart.com/O102782094H?off=5f3arx7d" class="cta-button" style="margin-top: 1rem;">
+    🚀 QUERO O GUIA COMPLETO AGORA!
+</a>
+            <p style="margin-top: 2rem; font-size: 1rem; color: #78350f; font-weight: 600;">
+                📚 Material desenvolvido por professor de Linguagens no Ensino Médio <br>
+                💯 Método eficaz de preparação para o ENEM<br>
+                ⭐ Conteúdo atualizado com as novidades da Cartilha  ENEM 2025
+            </p>
+        </div>
+                </div>
+            </div>
+        </section>
+        <section class="theme-section" id="theme1" style="margin-top: 0;">
+            <div class="theme-header">
+                <span class="theme-number">01</span>
+                <h2 class="theme-title">Proteção de crianças na era digital</h2>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    Contexto e relevância
+                </h3>
+                <p>Um tema plausível, considerando os <strong>35 anos do Estatuto da Criança e do Adolescente (ECA)</strong> em 2025 e os debates sobre o "ECA Digital", violência online, adultização precoce e o impacto das redes na juventude. O ambiente digital trouxe riscos inéditos: cyberbullying, aliciamento, exposição a conteúdos impróprios, vazamento de dados e impactos na saúde mental.</p>
+                <div>
+                    <span class="context-badge">ECA 35 anos</span>
+                    <span class="context-badge">Violência online</span>
+                    <span class="context-badge">Saúde mental</span>
+                    <span class="context-badge">Proteção de dados</span>
+                </div>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    Repertório sociocultural
+                </h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-title">ECA (Lei 8.069/1990)</div>
+                        <div class="card-content">Marco legal que completa 35 anos em 2025, estabelecendo proteção integral e prioridade absoluta aos direitos de crianças e adolescentes.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Shoshana Zuboff (2019)</div>
+                        <div class="card-content">"A era do capitalismo de vigilância" - Análise sobre como empresas de tecnologia coletam e monetizam dados pessoais, inclusive de menores.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">PL 2628/2022</div>
+                        <div class="card-content">Projeto de lei do "ECA Digital" que busca adaptar a proteção infanto-juvenil aos desafios do ambiente digital.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">UNICEF (2021)</div>
+                        <div class="card-content">Relatório "Situação mundial da infância 2021: na minha mente" - Dados sobre impactos da internet na saúde mental globalmente.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">LGPD (Lei 13.709/2018)</div>
+                        <div class="card-content">Art. 14: Proteção especial aos dados pessoais de crianças e adolescentes, exigindo consentimento parental específico.</div>
+                    </div>
+                </div>
+                <div class="strategy-card">
+                    <h4 class="card-title">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        Uso estratégico do repertório
+                    </h4>
+                    <div class="card-content">
+                        <p>Use <strong>Zuboff</strong> para elevar seu argumento sobre "redes sociais". Não se trata apenas de "vício em tela", mas de um modelo econômico. O <strong>"Capitalismo de vigilância"</strong> transforma a atenção e as emoções da criança em <strong>matéria-prima (commodity)</strong> para gerar lucro. Isso prova que o problema é sistêmico e exige regulação (seu D2).</p>
+                        <p style="margin-top: 1rem;">Combine o <strong>ECA (1990)</strong> com a <strong>LGPD (2018)</strong> para mostrar uma "incoerência legal": a lei de proteção máxima (ECA) é analógica e não foi atualizada, enquanto a lei de dados (LGPD) é mais moderna, mas insuficiente para os riscos psicossociais.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    Contextualizações para introdução
+                </h3>
+                <div class="card-grid">
+                    <div class="card"><div class="card-title">📺 Documentário: "O dilema das redes" (2020)</div><div class="card-content">Ilustrar como algoritmos são projetados para viciar usuários, incluindo crianças, em plataformas digitais.</div></div>
+                    <div class="card"><div class="card-title">💡 Conceito: Sharenting</div><div class="card-content">Discutir a exposição precoce de crianças nas redes por seus próprios pais, violando privacidade e criando rastro digital permanente.</div></div>
+                    <div class="card"><div class="card-title">📅 Fato: 35 anos do ECA (2025)</div><div class="card-content">Contrastar avanços na proteção offline com os novos desafios do mundo digital que o estatuto não previa.</div></div>
+                </div>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                    Tese proposta
+                </h3>
+                <div class="thesis-box">
+                    A proteção de crianças e adolescentes na era digital exige atualização urgente do marco legal brasileiro, com criação de mecanismos específicos de responsabilização de plataformas digitais, educação para uso consciente da internet e fortalecimento de redes de apoio que previnam e combatam violências virtuais, garantindo que os direitos previstos no ECA se estendam ao ambiente online.
+                </div>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                    Argumentos estruturados
+                </h3>
+                <div class="argument">
+                    <div class="argument-header">Argumento 1</div>
+                    <span class="argument-category">Saúde mental e desenvolvimento</span>
+                    <p>Em primeira análise, é crucial destacar como a exposição precoce e desregulada às redes sociais compromete o desenvolvimento saudável de crianças e adolescentes. Nesse sentido, segundo o relatório do UNICEF (2021), o uso excessivo de internet está associado a ansiedade, depressão e baixa autoestima em jovens. Além disso, algoritmos viciantes, como analisado por Shoshana Zuboff em "A era do capitalismo de vigilância" (2019), exploram vulnerabilidades psicológicas infantis para maximizar engajamento. Dessa forma, sem regulamentação adequada, uma geração inteira cresce exposta a padrões irreais e cyberbullying, o que molda negativamente sua autoimagem, evidenciando a urgência de uma supervisão digital efetiva.</p>
+                </div>
+                <div class="argument">
+                    <div class="argument-header">Argumento 2</div>
+                    <span class="argument-category">Direitos e proteção legal</span>
+                    <p>Ademais, constata-se que o ECA (1990), apesar de seus 35 anos de vigência, não contempla especificamente as violências e explorações do ambiente digital. De fato, casos de aliciamento online e vazamento de dados infantis evidenciam lacunas legais críticas. Embora o PL 2628/2022, o "ECA Digital", busque preencher essa lacuna, sua tramitação lenta expõe milhões de crianças a riscos. Paralelamente, a LGPD (2018) oferece proteção parcial aos dados, mas falta fiscalização efetiva e mecanismos de denúncia acessíveis que garantam a aplicação real dos direitos previstos constitucionalmente, reforçando a tese de que o marco legal precisa ser urgentemente atualizado.</p>
+                </div>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+                    Proposta de intervenção
+                </h3>
+                <div class="intervention-box">
+                    <div class="intervention-item"><div class="intervention-label">Agente:</div><p>Congresso Nacional em parceria com Ministério dos Direitos Humanos e Cidadania e Ministério da Justiça.</p></div>
+                    <div class="intervention-item"><div class="intervention-label">Ação:</div><p>Aprovar e regulamentar o "ECA Digital" (resolvendo o D2) estabelecendo responsabilidades das plataformas e criar programa nacional de educação digital (resolvendo o D1).</p></div>
+                    <div class="intervention-item"><div class="intervention-label">Meio/Modo:</div><p>Através de legislação que obrigue verificação etária rigorosa, moderação de conteúdo, transparência algorítmica e limites de tempo de uso para menores, além de inclusão de letramento digital no currículo escolar.</p></div>
+                    <div class="intervention-item"><div class="intervention-label">Finalidade:</div><p>Proteger crianças e adolescentes de violências digitais e capacitar famílias e educadores para mediação segura do uso de tecnologias.</p></div>
+                    <div class="intervention-item"><div class="intervention-label">Detalhamento:</div><p>As plataformas devem implementar sistemas de verificação de idade por inteligência artificial e ser obrigadas a reportar crimes contra menores às autoridades em até 24 horas, sob pena de multas proporcionais ao faturamento, similar ao modelo da União Europeia (Digital Services Act).</p></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="cta-box">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24" style="width: 2.5rem; height: 2.5rem; stroke: #92400e; margin-bottom: 1rem;">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <br>
+                Gostou desta degustação premium?
+            </h2>
+            <p style="font-size: 1.15rem; line-height: 1.9;">
+                Este foi apenas <strong>1 dos 10 temas completos</strong> que você encontrará no guia definitivo!<br>
+                <strong>Mais 9 temas igualmente detalhados</strong> te aguardam, incluindo:<br><br>
+                ✅ Emergência climática no Brasil (COP30 2025)<br>
+                ✅ Vício em apostas online<br>
+                ✅ Inteligência artificial e mercado de trabalho<br>
+                ✅ Envelhecimento populacional<br>
+                ✅ Saúde mental entre jovens<br>
+                ✅ Precarização e uberização do trabalho<br>
+                ✅ Inclusão de pessoas com deficiência<br>
+                ✅ Combate à desinformação<br>
+                ✅ Violência nas escolas<br><br>
+                <strong style="font-size: 1.3rem; color: #92400e;">+ Resumo comparativo de todos os temas</strong><br>
+                <strong style="font-size: 1.3rem; color: #92400e;">+ Dicas de ouro e checklist do 1000</strong><br>
+                <strong style="font-size: 1.3rem; color: #92400e;">+ Repertórios versáteis para múltiplos temas</strong><br>
+                <strong style="font-size: 1.3rem; color: #92400e;">+ Estrutura da redação </strong>
+            </p>
+            <a href="https://pay.hotmart.com/O102782094H?off=5f3arx7d" class="cta-button" style="margin-top: 1rem;">
+    🚀 QUERO O GUIA COMPLETO AGORA!
+</a>
+            <p style="margin-top: 2rem; font-size: 1rem; color: #78350f; font-weight: 600;">
+                📚 Material desenvolvido por professor de Linguagens no Ensino Médio <br>
+                💯 Método eficaz de preparação para o ENEM<br>
+                ⭐ Conteúdo atualizado com as novidades da Cartilha  ENEM 2025
+            </p>
+        </div>
+
+        <div style="background: white; border-radius: 20px; padding: 3rem; margin: 3rem 0; box-shadow: var(--shadow); text-align: center;">
+            <h2 style="color: var(--primary); font-size: 2rem; margin-bottom: 2rem;">
+                <svg class="icon" viewBox="0 0 24 24" style="width: 2.5rem; height: 2.5rem; stroke: var(--primary);">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <br>
+                O que você ganha com o guia completo?
+            </h2>
+            <div class="card-grid" style="text-align: left;">
+                <div class="card" style="border-left-color: #8b5cf6;">
+                    <div class="card-title" style="color: #8b5cf6;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        10 temas completos
+                    </div>
+                    <div class="card-content">Cada tema com contexto, repertório sociocultural, teses, argumentos estruturados e propostas de intervenção detalhadas.</div>
+                </div>
+                <div class="card" style="border-left-color: #ec4899;">
+                    <div class="card-title" style="color: #ec4899;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        Estratégias de uso
+                    </div>
+                    <div class="card-content">Aprenda COMO usar cada repertório para provar sua tese (Competência II) - o diferencial para nota 900+.</div>
+                </div>
+                <div class="card" style="border-left-color: #14b8a6;">
+                    <div class="card-title" style="color: #14b8a6;">
+                        <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        Ranking de probabilidade
+                    </div>
+                    <div class="card-content">Saiba quais temas priorizar no seu estudo com base na análise de relevância e urgência para 2025.</div>
+                </div>
+                <div class="card" style="border-left-color: #f59e0b;">
+                    <div class="card-title" style="color: #f59e0b;">
+                        <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        Repertórios versáteis
+                    </div>
+                    <div class="card-content">Lista de referências que funcionam para múltiplos temas - sua caixa de ferramentas para qualquer tema que cair.</div>
+                </div>
+                <div class="card" style="border-left-color: #6366f1;">
+                    <div class="card-title" style="color: #6366f1;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                        Checklist do 1000
+                    </div>
+                    <div class="card-content">O que sempre fazer e o que nunca fazer - dicas práticas para não perder pontos bobos e garantir sua nota máxima.</div>
+                </div>
+                <div class="card" style="border-left-color: #10b981;">
+                    <div class="card-title" style="color: #10b981;">
+                        <svg class="icon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        Estrutura 
+                    </div>
+                    <div class="card-content"> Como estruturar introdução, desenvolvimentos e conclusão em qualquer tema.</div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding: 3rem 0; color: #64748b;">
+            <p style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">
+                <svg class="icon" style="width: 20px; height: 20px; display: inline-block; vertical-align: middle;" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                E-book: 10 Supertemas temas ENEM 2025 - Degustação Premium
+            </p>
+            <p style="font-size: 0.95rem;">Prof. Jozimar Bernardo</p>
+            <p style="font-size: 0.85rem; margin-top: 1rem;">© 2025 - material didático protegido por direitos autorais</p>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Esta é uma versão de degustação. O material completo contém 10 temas totalmente detalhados.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Scroll to top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Progress bar e Back to Top
+        window.addEventListener('scroll', () => {
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight - windowHeight;
+            const scrolled = window.scrollY;
+            const progress = (scrolled / documentHeight) * 100;
+            document.getElementById('progressBar').style.width = progress + '%';
+            
+            const backToTop = document.getElementById('backToTop');
+            
+            if (scrolled > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        // Animações ao scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .argument').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
